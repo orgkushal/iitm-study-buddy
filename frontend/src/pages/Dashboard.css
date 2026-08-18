@@ -1,0 +1,60 @@
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #f8f9fa;
+  }
+  
+  .dashboard-main {
+    display: flex;
+    flex-grow: 1;
+    padding: 2rem;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 80px auto 0;
+    width: 100%;
+  }
+  
+  .dashboard-left {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .update-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .update-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+  }
+  
+  .update-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #1a365d;
+  }
+  
+  .update-header span {
+    color: #2563eb;
+    font-weight: 600;
+  }
+  
+  .update-card h3 {
+    margin: 0 0 1rem 0;
+    font-size: 1.125rem;
+    color: #1a365d;
+  }
+  
+  .update-card p {
+    color: #4a5568;
+    line-height: 1.6;
+    margin: 0;
+  }
+  

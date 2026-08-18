@@ -1,0 +1,18 @@
+.courseOverview {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  
+  .contentWrapper {
+    display: flex;
+    width: 100%;
+    padding-top: 4rem;
+  }
+  
+  @media (max-width: 991px) {
+    .contentWrapper {
+      flex-direction: column;
+    }
+  }

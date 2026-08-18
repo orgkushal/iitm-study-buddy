@@ -1,0 +1,151 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;  /* Full width of the screen */
+  box-sizing: border-box;  /* Ensure padding is included in the element's width */
+}
+
+.headerContent {
+  width: 100%;  /* Ensure the content spans the full width */
+  background-color: #ebebeb;
+  display: flex;
+  margin-top: 34px;
+  padding: 2px 6px 2px 13px;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+  
+  .controlButtons {
+    background-color: #d9d9d9;
+    display: flex;
+    padding: 16px 24px 16px 80px;
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  
+  @media (max-width: 991px) {
+    .controlButtons {
+      padding: 16px 20px;
+    }
+  }
+  
+  .controlButton {
+    border: 1px solid #000;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+  }
+  
+  .controlButton:nth-child(1) {
+    background-color: #02ba02;
+  }
+  
+  .controlButton:nth-child(2) {
+    background-color: #9db69d;
+  }
+  
+  .controlButton:nth-child(3) {
+    background-color: #f64f02;
+  }
+  
+  .headerContent {
+    background-color: #ebebeb;
+    display: flex;
+    margin-top: 34px;
+    width: 100%;
+    padding: 2px 6px 2px 13px;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  @media (max-width: 991px) {
+    .headerContent {
+      padding: 2px 20px;
+    }
+  }
+  
+  .institutionInfo {
+    display: flex;
+    gap: 15px;
+    font-family: Inter, sans-serif;
+    color: #000;
+  }
+  
+  .logo {
+    aspect-ratio: 0.99;
+    object-fit: contain;
+    width: 86px;
+  }
+  
+  .institutionDetails {
+    display: flex;
+    margin: auto 0;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-basis: 0;
+  }
+  
+  .institutionName {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+  }
+  
+  .programName {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+  }
+  
+  .navigation {
+    align-self: start;
+    display: flex;
+    margin-top: 19px;
+    flex-direction: column;
+  }
+  
+  .navIcons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  @media (max-width: 640px) {
+    .navIcons {
+      display: none;
+    }
+  }
+  
+  .navIcon {
+    object-fit: contain;
+    height: 35px;
+  }
+  
+  .navLinks {
+    display: flex;
+    margin-top: 5px;
+    gap: 8px;
+    color: #000;
+    font: 500 15px Inter, sans-serif;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  @media (max-width: 640px) {
+    .navLinks {
+      justify-content: flex-end;
+    }
+  }
+  
+  .navLink {
+    padding: 0 10px;
+    text-decoration: none;
+    color: inherit;
+  }

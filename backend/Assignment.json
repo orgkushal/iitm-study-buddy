@@ -1,0 +1,12 @@
+{
+  "title": "Software Engineering Week 2 Assignment",
+  "due_date": "2025-03-29",
+  "max_score": 100,
+  "questions": [
+    {
+      "text": "A doctor specifies that if the oxygen saturation level is too low, the device must alert the doctor.",
+      "type": "MCQ",
+      "options": ["Ambiguous", "Inconsistency", "Incompleteness", "None of above"],
+      "correct_answers": ["Ambiguous"]  }
+  ]
+}

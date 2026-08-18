@@ -1,0 +1,98 @@
+.sidebar {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 20px; /* Adjust as needed */
+  height: calc(100vh - 40px); /* Adjust based on your layout */
+  overflow-y: auto;
+}
+
+@media (max-width: 991px) {
+  .sidebar {
+    width: 100%;
+    padding: 0;
+    position: static;
+    height: auto;
+  }
+}
+
+.sidebarTitle {
+  color: #000;
+  margin-bottom: 14px;
+  font: 32px Buenard, serif;
+}
+
+.courseList {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media (max-width: 640px) {
+  .courseList {
+    align-items: center;
+  }
+}
+
+.courseTile {
+  background-color: #f4f4f4; /* Course tile background */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.courseTile:hover {
+  transform: translateY(-10px); /* Moves the tile upward slightly */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2); /* Larger shadow for floating effect */
+  background-color: #fff; /* Optional: change background color on hover */
+  z-index: 10; /* Brings the tile above other content */
+}
+
+@media (max-width: 640px) {
+  .courseTile {
+    width: 100%; /* Full width for smaller screens */
+    padding: 15px;
+  }
+}
+
+.courseButton {
+  background-color: #8b0000;
+  color: #fff;
+  padding: 38px 13px;
+  width: 190px;
+  font: 20px Buenard, serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.courseButton:hover {
+  background-color: #a30000;
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.goToCourseButton {
+  background-color: #d9d9d9;
+  border: 1px solid #000;
+  padding: 8px 33px;
+  font-size: 16px;
+  color: #000;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.goToCourseButton:hover {
+  background-color: #bfbfbf;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+

@@ -1,0 +1,27 @@
+# ---- Python / backend ----
+__pycache__/
+*/__pycache__/
+*.py[cod]
+env/
+venv/
+.venv/
+*.egg-info/
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Databases & generated artifacts ----
+*.db
+instance/
+chroma_db/
+
+# ---- Node / frontend ----
+node_modules/
+my_app/react_frontend/build/
+
+# ---- OS / editor ----
+.DS_Store
+.vscode/
+.idea/

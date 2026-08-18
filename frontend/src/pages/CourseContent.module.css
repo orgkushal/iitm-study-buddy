@@ -1,0 +1,367 @@
+/* General course content styles */
+/* Button styling */
+button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Close Modal Button */
+.closeModal {
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 5px;
+}
+
+.closeModal:hover {
+  background-color: darkred;
+}
+
+/* Modal styling */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalContent {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  position: relative;
+}
+
+.addButton {
+  margin-bottom: 20px;
+}
+
+.courseContent {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  margin-top: 0;
+  flex-grow: 1;
+  width: 97%;
+  padding: 22px 24px 77px;
+  padding-top: 80px;
+  border-radius: 10px;
+  min-height: 100vh;
+}
+
+@media (max-width: 991px) {
+  .courseContent {
+    max-width: 100%;
+    margin-top: 0;
+    padding-left: 20px;
+    padding-top: 100px;
+  }
+}
+
+/* Wrapper for content and week list */
+.contentWrapper {
+  display: flex;
+  gap: 20px;
+  margin-top: 60px;
+}
+
+@media (max-width: 991px) {
+  .contentWrapper {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+}
+
+/* Week list styles */
+.weekList {
+  display: flex;
+  width: 25%;
+  flex-direction: column;
+  font: 400 20px 'Buenard', sans-serif;
+}
+
+@media (max-width: 991px) {
+  .weekList {
+    width: 100%;
+    margin-top: 40px;
+  }
+}
+
+/* Week items */
+.weekItem {
+  background-color: #fff;
+  margin-top: 24px;
+  padding: 12px 20px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.weekItem:hover {
+  background-color: #f5f5f5;
+}
+
+.weekItem.active {
+  background-color: #959595;
+  color: white;
+  font-weight: bold;
+}
+
+@media (max-width: 991px) {
+  .weekItem {
+    padding: 12px 16px;
+  }
+}
+
+/* Lecture dropdown for each week */
+.lectureDropdown {
+  margin-top: 10px;
+  padding-left: 10px;
+  background-color: #eaeaea;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.lectureItem {
+  padding: 8px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  background-color: #ecf0f1;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.lectureItem:hover {
+  background-color: #bdc3c7;
+}
+
+.lectureContent {
+  margin-top: 20px;
+}
+
+.lectureVideo {
+  margin-top: 20px;
+}
+
+
+.active {
+  background-color: #3498db;
+  color: white;
+}
+
+/* Course details section */
+.courseDetails {
+  display: flex;
+  width: 75%;
+  flex-direction: column;
+  font: 400 20px 'Buenard', sans-serif;
+  background-color: #fff;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+@media (max-width: 991px) {
+  .courseDetails {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 40px;
+  }
+}
+
+/* Header of course details */
+.courseHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.courseTitle {
+  flex-grow: 1;
+  font-size: 1.75rem;
+  color: #1a365d;
+}
+
+.editButton {
+  background-color: #3182ce;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  border: none;
+}
+
+.editButton:hover {
+  background-color: #2b6cb0;
+}
+
+.courseImage {
+  aspect-ratio: 1.49;
+  object-fit: contain;
+  object-position: center;
+  width: 100%;
+  max-width: 427px;
+  margin-top: 32px;
+}
+
+/* Utility for hiding elements visually */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Header related styles */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.brandSection {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  height: 50px;
+  width: 90px;
+}
+
+.headerText {
+  display: flex;
+  flex-direction: column;
+}
+
+.navIcons {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.navItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;              /* Use flexbox for centering */
+  align-items: center;        /* Vertically center */
+  justify-content: center;    /* Horizontally center */
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  z-index: 999;
+}
+
+/* Centered content within the modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5); /* Dim background */
+  z-index: 999; /* Ensure the modal is above all other content */
+}
+
+.modalContent {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 400px; /* Set a specific width */
+  max-width: 90%; /* Ensure it's responsive on smaller screens */
+  position: relative;
+}
+
+
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modalContent h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+input,
+select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px;
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+
+.closeButton {
+  display: block;
+  margin-top: 20px; /* Add space above the close button */
+  width: 100%;      /* Make the button take the full width */
+  padding: 10px;
+  background-color: #ff4d4d; /* A nice red color for close */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.closeButton:hover {
+  background-color: #ff1a1a; /* Darker red on hover */
+}

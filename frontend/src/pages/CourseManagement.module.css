@@ -1,0 +1,109 @@
+.courseManagement {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  margin-top: 80px; /* Adjusted to match other pages with standard Header */
+  padding: 2rem;
+  background-color: #f7fafc;
+  flex: 1;
+}
+
+.currentCourses {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.courseContainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.courseSidebar {
+  background-color: #edf2f7;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.courseCard {
+  font-size: 1.25rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.goToCourseButton {
+  background-color: #3182ce;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.goToCourseButton:hover {
+  background-color: #2b6cb0;
+}
+
+.courseContent {
+  flex: 1;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #2d3748;
+}
+
+.assignmentList {
+  list-style: none;
+  padding: 0;
+}
+
+.assignmentList li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.activeAssignment {
+  font-weight: bold;
+  color: #2b6cb0;
+}
+
+.inactiveAssignment {
+  color: #718096;
+}
+
+.submissionList {
+  list-style: none;
+  padding: 0;
+}
+
+.submissionItem {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.stats p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  color: #2d3748;
+}
